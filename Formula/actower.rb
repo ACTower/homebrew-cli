@@ -13,7 +13,7 @@ class Actower < Formula
   S3_BUCKET = "actower-releases"
   S3_REGION = "us-west-2"
   STAGE     = "prod" # dev|qa never touch this formula; brew users get prod only
-  VERSION   = "1.3.7"
+  VERSION   = "1.3.8"
   # ─────────────────────────────────────────────────────────────────────────
 
   desc "Control tower for AI coding agents — monitor, approve, and audit"
@@ -21,7 +21,7 @@ class Actower < Formula
 
   url "https://#{S3_BUCKET}.s3.#{S3_REGION}.amazonaws.com/#{STAGE}/v#{VERSION}/actower-#{VERSION}.tar.gz"
   version VERSION
-  sha256 "c5ba38a0be3dc492e35fea1051d915c3af054d24a6f133a9b1e8f0bf2615852f"
+  sha256 "2bf58e24ed4640e815afa24ec35d3ec702fe4e76a2d18529b59c7b6100e87c64"
 
   # ACTower is commercial software; the source is not open.
   license :cannot_represent
